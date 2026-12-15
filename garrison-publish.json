@@ -1,0 +1,9 @@
+{
+  "mods": {
+    "chagatai": {
+      "sha256": "a6540843b91bc5fbd08dd84dd269b33ee7510e91f28ce93462799d465b3febc5",
+      "version": "0.7.3"
+    }
+  },
+  "schema": "garrison.publisher/v1"
+}
