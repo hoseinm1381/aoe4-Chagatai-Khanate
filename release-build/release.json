@@ -1,0 +1,47 @@
+{
+  "id": "chagatai",
+  "mod_key": "chagatai",
+  "version": "0.9.2",
+  "date": "2026-12-24",
+  "owner": "ac8da4d112bf433c888433228510b447",
+  "base": {
+    "name": "chagatai-0.9.1.zip",
+    "version": "0.9.1",
+    "tag": "chagatai-v0.9.1",
+    "zip": "b74129daff51f62687a7a22a461f44cfd673ccb07ea6e10bd1f31398696daf27",
+    "sga": "29434c6a99be995f54426f350cd1c2a70f59bcda6894c10115e933cdb95e31c1"
+  },
+  "simulation": "scar/chagatai/garrison_civ_ai.scar",
+  "prior": {
+    "name": "chagatai-0.7.3.zip",
+    "version": "0.7.3",
+    "tag": "chagatai-v0.7.3",
+    "zip": "a6540843b91bc5fbd08dd84dd269b33ee7510e91f28ce93462799d465b3febc5",
+    "sga": "c53b9bd807c4c8ac46d19030900d66de9c5d09a84443f39af16be3dd9a94a252"
+  },
+  "members": {
+    "art/scenario/chagatai/almaliq/model.rgo": "0d81cb8053508d28d3a698461d838cc3732e261e4ef24e2bc7c0b2c14c813782",
+    "art/scenario/chagatai/court/model.rgo": "0d81cb8053508d28d3a698461d838cc3732e261e4ef24e2bc7c0b2c14c813782",
+    "art/scenario/chagatai/ili/model.rgo": "0d81cb8053508d28d3a698461d838cc3732e261e4ef24e2bc7c0b2c14c813782",
+    "art/scenario/chagatai/melee/model.rgo": "9c829a74837ab6344389e8daa932e75d6e3abe856f6fb96afb691f90b662fd02",
+    "art/scenario/chagatai/mint/model.rgo": "0d81cb8053508d28d3a698461d838cc3732e261e4ef24e2bc7c0b2c14c813782",
+    "art/scenario/chagatai/ordu/model.rgo": "0d81cb8053508d28d3a698461d838cc3732e261e4ef24e2bc7c0b2c14c813782",
+    "art/scenario/chagatai/pasture/model.rgo": "9fe1454682269027a085c2af1a97a74ac89bdee6237da72f06aa7cc31c03e99f",
+    "art/scenario/chagatai/qarshi/model.rgo": "0d81cb8053508d28d3a698461d838cc3732e261e4ef24e2bc7c0b2c14c813782",
+    "art/scenario/chagatai/ranged/model.rgo": "82e922ca663533a49fc8dc396863af33f2e1163a257f1a4aebba56907801850d",
+    "art/scenario/chagatai/steppe_hearth/model.rgo": "b8375049ed210e78c687d0ecf14d66b61911481aa6f1f539a4695891493ee8cb",
+    "scar/chagatai/garrison_civ_ai.scar": "ccaca46fd3845cf58a690bed785087405b560635773c662dfcd20c1b2313f146",
+    "ui/icons/garrison/chagatai/presentation_060/flag_list_small.rrtex": "228e21689fc595c7d92fa03b72cf975836d2822b26d634794e79846c83e3c297",
+    "ui/images/garrison/chagatai/presentation/flag_background.rrtex": "fcbbdea1f4d55669a4899fcec55ed23fc02f82fdf3c20784b9f86e37b1c68d82",
+    "ui/images/garrison/chagatai/presentation/flag_fade.rrtex": "6966828733c93634438438206acca540c0c6c3b08f722f48a007e08af14bd2db",
+    "ui/images/garrison/chagatai/presentation/flag_list.rrtex": "ba3b4d7506c309561de456bd63586495b474231aad4cd9410cb6dcb9d186e81b",
+    "ui/images/garrison/chagatai/presentation/flag_list_small.rrtex": "8647414c3b9820a2a83c38c50b7d70ce42c2de605b85de98057185a6761b86d6",
+    "ui/images/garrison/chagatai/presentation/flag_loading.rrtex": "6f0adaea08dcec4b085e26ab3724e726071b57bc200a8212fbd0f50aa658fbcd",
+    "ui/images/garrison/chagatai/presentation/flag_mastery.rrtex": "7e9d32d64d3124e8f58bbf87c3dea72281d6f5c25a7170f2d2b4de34333b8066",
+    "ui/images/garrison/chagatai/presentation/flag_pattern.rrtex": "48d3e0529e05e5cf80f4b4db460bee8d796fcbeb0eea2bfd7b502fa1b923c64b",
+    "ui/images/garrison/chagatai/presentation/flag_secondary.rrtex": "c432c0c6faf2f5a299d427e953506e2f600c3d6d230877378921eaeed8dc2709",
+    "ui/images/garrison/chagatai/presentation/flag_secondary_small.rrtex": "09c3963b11dbfbfa0e81c8e56eae74478a32e2a200bd0829aab69b13252fa5e8",
+    "ui/images/garrison/chagatai/presentation_060/flag_background.rrtex": "d829ab12e3a43e0286fe87c6805f4d0e70beae9afe9b3e7fbc5524b1eda17c2a"
+  },
+  "changes": "Restores the ten earlier building animation controllers. Uses world positions for AI construction and stable unit order for AI choices. Updates lobby flags, the loading screen, player card, HUD and mastery banner. Keeps the original tile."
+}
