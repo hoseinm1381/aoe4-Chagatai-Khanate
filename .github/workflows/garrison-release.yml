@@ -1,0 +1,35 @@
+name: Build and publish Garrison
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'release-build/monarch.json'
+      - 'release-build/publish.py'
+      - '.github/workflows/garrison-release.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: garrison-release-${{ github.repository }}
+  cancel-in-progress: false
+jobs:
+  release:
+    if: github.ref == 'refs/heads/main'
+    runs-on: windows-latest
+    timeout-minutes: 90
+    env:
+      PYTHONUTF8: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+          sparse-checkout: release-build
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.13.3'
+      - name: Install pinned SGA archiver
+        run: cargo install --git https://github.com/BjornTheProgrammer/sga-archiver --rev cdbba725f63ae5ea049531470f31d61a38d7fb22 --locked
+      - name: Build, verify and publish
+        run: python release-build/publish.py
