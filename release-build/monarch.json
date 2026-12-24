@@ -1,0 +1,19 @@
+{
+  "version": "0.9.4",
+  "date": "2026-12-24",
+  "changes": "Preload the Dominion Monarch for this civilization and use its matching squad instead of the English fallback.",
+  "base": {
+    "name": "chagatai-0.9.3.zip",
+    "version": "0.9.3",
+    "zip": "7e6547a4f8d9ec8a06c3b34ec44eb660b29fe9e4362be0271cbe71488d9484be",
+    "sga": "af2a64f23b7f9288e44ebd8ef5bdfa9cd788a6d604b167122014f53d8899e25e"
+  },
+  "dispatcher": {
+    "member": "scar/garrison/chagatai/dispatcher.scar",
+    "sha256": "826ec8c3a000788475974c457e64c879c66dbb6c6523ae0fdd7865487c3106b6"
+  },
+  "members": {
+    "scar/garrison/chagatai/dispatcher.scar": "8320b53e19ca306d9e28eb69c260cda287c046ffe4001650e03dc31a34003064",
+    "garrison/civilizations.json": "9160f6bf6c2de198eee1da5a372df75c208670812c51cc61c96d8d54372a43ad"
+  }
+}

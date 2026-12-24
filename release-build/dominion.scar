@@ -1,0 +1,18 @@
+-- Only handle this civilization's Monarch. Chain other requests to the prior handler.
+do
+    local getSquad = Regicide_GetSquad
+    if type(getSquad) == "function" then
+        local monarch = "unit_king_1_mon"
+        -- Include the shared Monarch in the existing per-race prematch precache.
+        squads[#squads + 1] = monarch
+        function Regicide_GetSquad(race, kind)
+            if race == resourceRace and kind == "king" then
+                local bp = BP_GetSquadBlueprint(monarch)
+                assert(bp ~= nil, "Missing Dominion Monarch: " .. monarch)
+                print("GARRISON_DOMINION_KING " .. resourceRace .. " " .. monarch)
+                return bp
+            end
+            return getSquad(race, kind)
+        end
+    end
+end
