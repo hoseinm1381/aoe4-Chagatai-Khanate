@@ -1,7 +1,24 @@
 # Automatic Garrison releases
 
-On main, changes to monarch.json or the release automation trigger the Windows release workflow. The job downloads the pinned public base, builds and verifies the patched SGA and ZIP, publishes the versioned GitHub release, then updates garrison-publish.json after verifying the asset.
+The workflow on `main` runs when the release recipe, catalog flag, publisher
+or workflow changes. It can also be started manually. The publisher chooses
+the higher numeric version from `monarch.json` and `catalog.json`. Use a new
+version for each release. Keep the two versions distinct.
 
-For a new Monarch-style release, update release-build/monarch.json and its matching source files and hashes. Set the base to the currently selected public release and increment the version. The build fails if the base, archive members or selected release differ. For other types of updates, adapt publish.py to invoke the appropriate reviewed builder and recipe. Source-only changes outside the trigger paths require workflow_dispatch or an updated recipe.
+For a catalog flag update, use the ZIP selected by `garrison-publish.json`
+as the base in `catalog.json`. Record the ZIP and SGA hashes, then update
+the version, date, notes, `catalog-flag.webp` and its SHA-256. Run
+`python catalog.py <base.zip> --out dist` from this folder to check the
+package locally. The builder keeps the released SGA byte for byte. It
+does not cook assets or install the archiver.
 
-The pinned archiver is built from its upstream MIT-licensed source. Native in-game testing remains a separate step.
+For a Dominion update, advance `monarch.json` using the currently selected
+ZIP, matching script inputs and hashes. The workflow builds the pinned
+archiver for this path. The current cover travels with the base ZIP.
+
+Run `python -m unittest discover` from this folder before publishing. The
+workflow verifies the selected base and the built ZIP before publication,
+then checks the uploaded asset and updates the selection by bundle ID.
+The SGA member's mod key can differ from the bundle ID. Never reuse a
+published version for different bytes. Source-only changes outside the
+workflow paths require an updated recipe. In-game verification is separate.
