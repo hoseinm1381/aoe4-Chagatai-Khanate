@@ -1,14 +1,14 @@
 {
   "mods": {
     "chagatai": {
-      "sha256": "b74129daff51f62687a7a22a461f44cfd673ccb07ea6e10bd1f31398696daf27",
+      "sha256": "6dd4248eb91bfdebfe52f6cc8451ef17d98649feebefb25e8882aab30e80eeeb",
       "tags": [
         "civilization",
         "mongols",
         "chagatai",
         "nomad"
       ],
-      "version": "0.9.1"
+      "version": "0.9.2"
     }
   },
   "schema": "garrison.publisher/v1"
